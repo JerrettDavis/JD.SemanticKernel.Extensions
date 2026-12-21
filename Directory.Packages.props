@@ -6,7 +6,7 @@
 
   <!-- ─── Build infrastructure (applied via Directory.Build.props) ─── -->
   <ItemGroup>
-    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.354" />
+    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.359" />
     <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="11.0.101" />
     <PackageVersion Include="Nerdbank.GitVersioning" Version="3.10.94" />
   </ItemGroup>
@@ -15,7 +15,7 @@
   <ItemGroup>
     <PackageVersion Include="Microsoft.Data.Sqlite" Version="10.0.16" />
     <PackageVersion Include="Microsoft.SemanticKernel" Version="1.83.0" />
-    <PackageVersion Include="PatternKit.Core" Version="0.147.41" />
+    <PackageVersion Include="PatternKit.Core" Version="0.147.43" />
     <PackageVersion Include="System.Text.Json" Version="11.0.1" />
     <PackageVersion Include="YamlDotNet" Version="18.1.1" />
   </ItemGroup>
